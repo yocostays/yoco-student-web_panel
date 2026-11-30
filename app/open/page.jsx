@@ -1,10 +1,10 @@
-import Open from '@/components/open'
-import React from 'react'
+import Open from "@/components/open";
 
-const page = () => {
-  return (
-      <Open/>
-  )
+export const metadata = {
+  title: "Download Yoco Stays",
+  description: "Download the Yoco Stays app from Google Play",
+};
+
+export default function Page() {
+  return <Open />;
 }
-
-export default page
